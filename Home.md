@@ -1,1 +1,1 @@
-Welcome to the covid19-romania wiki!
+👉 Start with the reading the [0. Prerequisites](https://github.com/denesdata/covid19-romania/wiki/0.-Prerequisites).
