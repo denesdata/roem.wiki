@@ -1,5 +1,5 @@
 # 🇷🇴💹📉📊 COVID-19 - Romanian Economic Impact Monitor Wiki
-This Wiki guides you through the technical steps of replicating the 🇷🇴💹📉📊 COVID-19 - Romanian Economic Impact Monitor site and walks you through the technologies used to build it. For any technical and visualization-related questions you may contact [Dénes](mailto:mail@csaladen.es). For economics-related queries and anything else about the site content, or further collaborations, you may contact [Levente](mailto:levente.szasz@econ.ubbcluj.ro).
+This Wiki guides you through the technical steps of replicating the 🇷🇴💹📉📊 COVID-19 - Romanian Economic Impact Monitor site and walks you through the technologies used to build it. For any technical or visualization-related questions you may contact [Dénes](mailto:mail@csaladen.es). For economics-related queries and anything else about the site content, or further collaborations, you may contact [Levente](mailto:levente.szasz@econ.ubbcluj.ro).
   
 __👉 Start by the reading the [0. Prerequisites](https://github.com/denesdata/covid19-romania/wiki/0.-Prerequisites).__
 
